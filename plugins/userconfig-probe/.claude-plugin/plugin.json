@@ -1,0 +1,22 @@
+{
+  "name": "userconfig-probe",
+  "version": "0.0.1",
+  "description": "Minimal userConfig probe — tests prompt + substitution.",
+  "author": {
+    "name": "Local test"
+  },
+  "userConfig": {
+    "greeting": {
+      "type": "string",
+      "title": "Greeting phrase",
+      "description": "A non-sensitive string to test userConfig substitution. Try 'hello world'.",
+      "sensitive": false
+    },
+    "api_token": {
+      "type": "string",
+      "title": "Fake API token",
+      "description": "A sensitive field to test keychain-backed userConfig prompting. Put any string here.",
+      "sensitive": true
+    }
+  }
+}

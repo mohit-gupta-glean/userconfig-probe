@@ -1,0 +1,13 @@
+{
+  "name": "userconfig-probe",
+  "owner": {
+    "name": "Local test"
+  },
+  "plugins": [
+    {
+      "name": "userconfig-probe",
+      "source": "./plugins/userconfig-probe",
+      "description": "Minimal plugin to test whether Claude Code's userConfig prompt fires and whether ${user_config.KEY} substitution works in command bodies."
+    }
+  ]
+}
